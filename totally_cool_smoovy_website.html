@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Totally Cool Smoovy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ice-blue: #7dd3fc;
+      --deep-blue: #0f172a;
+      --frost: #e0f2fe;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      background: radial-gradient(circle at top, #1e3a8a, #020617);
+    }
+
+    header h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 800;
+      color: var(--ice-blue);
+      text-shadow: 0 0 20px rgba(125, 211, 252, 0.6);
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 1.5rem auto 2.5rem;
+      font-size: 1.2rem;
+      color: var(--frost);
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 0.9rem 2rem;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #020617;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.4);
+    }
+
+    section {
+      padding: 5rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 1.5rem;
+      padding: 2rem;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .card h3 {
+      margin-bottom: 0.75rem;
+      color: var(--ice-blue);
+    }
+
+    .card p {
+      color: #cbd5f5;
+    }
+
+    footer {
+      padding: 2rem 1.5rem;
+      text-align: center;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: var(--ice-blue);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Totally Cool Smoovy</h1>
+      <p>
+        A bold, icy-fresh brand built to stand out. Clean vibes. Smooth energy.
+        Totally cool — always smoovy.
+      </p>
+      <a href="#about" class="cta">Learn More</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2 style="text-align:center; margin-bottom:3rem; font-size:2.2rem;">What We Do</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Creative Branding</h3>
+        <p>
+          We craft standout visuals and identities with a cold, clean aesthetic
+          that people remember.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Digital Presence</h3>
+        <p>
+          From websites to social media, we help your brand show up smooth and
+          professional online.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Modern Energy</h3>
+        <p>
+          Fresh ideas, sharp design, and forward momentum — no outdated vibes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="text-align:center; margin-bottom:3rem; font-size:2.2rem;">Why Totally Cool Smoovy?</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Unique Identity</h3>
+        <p>
+          We don't blend in. We build brands that feel different and confident.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Simple & Clean</h3>
+        <p>
+          No clutter. No confusion. Just smooth, effective design and messaging.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Built to Grow</h3>
+        <p>
+          Scalable foundations that grow with your business and your vision.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span>Totally Cool Smoovy LLC</span> · All rights reserved
+  </footer>
+</body>
+</html>
